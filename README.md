@@ -21,3 +21,4 @@ Edit `data.js` after EPRA's review (new prices start on the 15th).
 ## Deploy
 - Vercel: Add New Project, import the repo, preset "Other", Deploy.
 - Render: New, Static Site, import the repo, publish directory `.`, leave build command empty.
+"# safari-fuel" 
