@@ -1,0 +1,10 @@
+body{margin:0;background:#eef1ee;color:#14241c;font:16px/1.5 Overpass,sans-serif}
+main{max-width:640px;margin:auto;padding:20px}h1{font-weight:900;line-height:1.1}
+.sign{background:#0b5d3b;color:#fff;border:4px solid #fff;outline:3px solid #0b5d3b;border-radius:12px;padding:18px;margin:20px 3px}
+.sign strong{display:block;font-size:2.6rem;color:#ffd21f}
+label{display:block;margin:10px 0;font-weight:700}
+input,select{display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px solid #8a9a90;border-radius:6px}
+.check input{display:inline;width:auto}
+button{background:#ffd21f;border:0;border-radius:6px;padding:11px 18px;font:700 1rem Overpass,sans-serif;cursor:pointer;margin-right:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 14px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #cbd5ce;text-align:left}

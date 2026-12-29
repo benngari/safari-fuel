@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: safari-fuel
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""

@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safari Fuel: Kenya trip fuel calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet"></head><body><main>
+<h1>What will the drive cost?</h1><p id="period"></p>
+<div class="sign" aria-live="polite"><strong id="cost">KSh 0</strong><span id="detail">Enter your trip below.</span></div>
+<label>From<input id="from" value="Nairobi"></label><label>To<input id="to" value="Nakuru"></label>
+<button id="route">Get road distance</button> <a id="gmap" target="_blank" rel="noopener">Open in Google Maps</a>
+<p id="status"></p>
+<div class="grid">
+<label>Distance, one way (km)<input id="km" type="number" min="0" step="0.1"></label>
+<label>Car<select id="car"></select></label>
+<label>Fuel economy (km per litre)<input id="kml" type="number" min="1" step="0.1"></label>
+<label>Fuel<select id="fuel"><option value="0">Super petrol</option><option value="1">Diesel</option></select></label>
+<label>Price town<select id="town"></select></label>
+<label>Price (KSh per litre)<input id="price" type="number" step="0.01"></label>
+<label>People sharing<input id="people" type="number" min="1" value="1"></label>
+<label class="check"><input id="ret" type="checkbox"> Return trip</label></div>
+<h2>Compare all cars for this trip</h2><div class="scroll"><table><thead><tr><th>Car</th><th>Litres</th><th>KSh</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p><small>Fuel economy figures are typical estimates, not official data. Traffic, hills, load and AC change real use, so budget about 12% extra.</small></p>
+</main><script src="config.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
